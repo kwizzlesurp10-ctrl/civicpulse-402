@@ -3,7 +3,7 @@
   "chainId": 8453,
   "contractAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
   "payeeAddress": "0x0d25A44f74868eCE53B305C97139CF4B62963410",
-  "lastBlock": 65753413,
-  "lastSyncedAt": "2026-12-03T23:37:49.334Z",
+  "lastBlock": 65771820,
+  "lastSyncedAt": "2026-12-04T00:39:28.190Z",
   "totalSettlementsFound": 81
 }
